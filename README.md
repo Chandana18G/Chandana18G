@@ -1,6 +1,6 @@
 # Hi, I'm Chandana Gurusiddappa 👋
 
-M.Sc. student in **Applied Data Science & AI** at SRH University, based in **Regensburg, Germany**.
+M.Sc. student in **Applied Data Science & AI** at SRH University of Applied Sciences, based in **Regensburg, Germany**.
 I build machine-learning systems end to end: from messy public data to a model that is honestly
 evaluated and a tool someone can use.
 
@@ -60,7 +60,7 @@ More write-ups on my [portfolio](https://chandana18g.github.io/projects/).
 
 ## Education
 
-- **M.Sc. Applied Data Science & AI**, SRH University (2025 – 2027, expected)
+- **M.Sc. Applied Data Science & AI**, SRH University of Applied Sciences (2025 – 2027, expected)
 - **B.E. Computer Science & Engineering**, The National Institute of Engineering, Mysuru (2023 – 2025), First Class
 - **Diploma in Computer Science**, JSS Polytechnic for Women, Mysuru (2019 – 2022), First Class with Distinction
 
