@@ -52,6 +52,7 @@ More write-ups on my [portfolio](https://chandana18g.github.io/projects/).
 - **Machine learning:** scikit-learn, XGBoost, time-series forecasting, model evaluation & cross-validation
 - **NLP & GenAI:** RAG, hybrid retrieval (BM25 + dense), sentence-transformers, FAISS, OpenAI API, Hugging Face Transformers, spaCy, NLTK, gensim (LDA)
 - **Data & signals:** pandas, NumPy, SciPy, ETL pipelines, signal processing (sEMG)
+- **Cloud & data engineering:** Google Cloud (Pub/Sub, Cloud Run), BigQuery, PySpark
 - **Statistics:** statsmodels, JASP, hypothesis testing
 - **Visualisation & BI:** matplotlib, seaborn, Power BI (Power Query, DAX), Tableau, Excel
 - **Databases & tools:** PostgreSQL, MySQL, SQLite, MongoDB, Git, Docker, Linux, Jupyter, Streamlit
