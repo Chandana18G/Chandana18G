@@ -15,6 +15,12 @@ GenAI, in Regensburg or remote: up to 20 h/week during the semester, full-time i
 
 ## Projects
 
+### Data engineering & cloud
+
+| Project | What it does | Highlights |
+|---|---|---|
+| [**Wikipedia Live Pulse**](https://github.com/Chandana18G/wiki-live-pulse) <br><sub>M.Sc. team project · Dec 2026</sub> | Streaming pipeline on Google Cloud that analyses Wikipedia edits as they happen: bots vs humans, trending pages and unusual spikes. Python, Pub/Sub, Cloud Run, BigQuery, Streamlit. | **1.8 million edits in 24 h** · p95 latency **0.94 s** · replay test: no edit counted twice · cleared a backlog of 14,878 messages · cloud version now offline, runs live with Docker |
+
 ### Generative AI & NLP
 
 | Project | What it does | Highlights |
